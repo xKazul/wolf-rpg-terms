@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xkazul.github.io/wolf-rpg-terms/sitemap.xml
